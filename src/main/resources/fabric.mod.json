@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "butterchat",
+  "version": "1.1.0-unofficial.1",
+  "name": "Better Chat (UNOFFICIAL)",
+  "description": "Animated chat transitions for Minecraft 1.21.1.",
+  "authors": [
+    "wzz",
+    "JustHari01 (port)"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Better-Chat-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Better-Chat-1.21.1-Fabric-Port/issues"
+  },
+  "license": "Apache-2.0",
+  "environment": "client",
+  "mixins": [
+    {
+      "config": "butterchat.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  },
+  "icon": "assets/butterchat/icon.png"
+}

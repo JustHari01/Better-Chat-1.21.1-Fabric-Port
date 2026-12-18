@@ -1,0 +1,13 @@
+plugins { id 'fabric-loom' version '1.7.4' }
+group = 'com.wzz.butterchat'
+version = '1.1.0-unofficial.1'
+base { archivesName = 'better-chat-fabric-1.21.1' }
+repositories { mavenCentral() }
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.16.10'
+}
+java { toolchain.languageVersion = JavaLanguageVersion.of(21); withSourcesJar() }
+tasks.withType(JavaCompile).configureEach { options.release = 21; options.encoding = 'UTF-8' }
+jar { from('LICENSE') }
